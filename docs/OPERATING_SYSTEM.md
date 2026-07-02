@@ -213,6 +213,15 @@ At the end of every work session:
 
 The Operating System should always represent the current state of the project.
 
+## Git Workflow
+
+Every change follows the same workflow:
+
+1. git status
+2. git add .
+3. git commit -m "<message>"
+4. git push
+
 ## 2026-07-02
 
 ### Completed
